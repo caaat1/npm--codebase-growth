@@ -4,7 +4,7 @@ Track how a codebase grows. A Git hook takes one size snapshot per commit and ke
 
 Line counters tell you how big a project is today. codebase-growth tells you how it got there: when it doubled, whether files are getting bigger or just more numerous, and how much of it is tests.
 
-![The lines in this repo over its history, with and without tests](https://raw.githubusercontent.com/caaat1/stats--codebase-growth/HEAD/stats/general/graph.svg)
+![The lines in this repo over its history, with and without tests](https://raw.githubusercontent.com/caaat1/npm--codebase-growth/HEAD/stats/general/graph.svg)
 
 That is this repo's own chart, redrawn by its own hook.
 
