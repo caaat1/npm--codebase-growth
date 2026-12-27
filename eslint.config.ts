@@ -5,7 +5,7 @@ import {
   buildProject,
   pluginNNamespace,
 } from '@fibber/eslint-config-taut'
-import { buildPaletteDecision } from '@fibber/hwb-workbench/taut'
+import { buildPaletteDecision } from '@fibber/workbench-color-customizations-hwb/taut'
 
 import packageJson from './package.json' with { type: 'json' }
 
