@@ -190,11 +190,11 @@ importers:
   .:
     devDependencies:
       '@fibber/eslint-config-taut':
-        specifier: github:caaat1/eslint--config--taut#v0.1.16
-        version: https://codeload.github.com/caaat1/eslint--config--taut/tar.gz/5b861e1ca4b13632f76ff4da366917088e7c181a(eslint@10.15.0)(typescript@6.0.3)
+        specifier: github:caaat1/eslint--config--taut#v0.1.18
+        version: https://codeload.github.com/caaat1/eslint--config--taut/tar.gz/cfd2e436ccad77ddf4994177e40ea275158fc442(eslint@10.15.0)(typescript@6.0.3)
       '@fibber/workbench-color-customizations-hwb':
         specifier: github:caaat1/npm--workbench-color-customizations--hwb#v0.5.0
-        version: https://codeload.github.com/caaat1/npm--workbench-color-customizations--hwb/tar.gz/5506e5ee2b33170d65c8061517b56bedefbc4218(@fibber/eslint-config-taut@https://codeload.github.com/caaat1/eslint--config--taut/tar.gz/5b861e1ca4b13632f76ff4da366917088e7c181a(eslint@10.15.0)(typescript@6.0.3))
+        version: https://codeload.github.com/caaat1/npm--workbench-color-customizations--hwb/tar.gz/5506e5ee2b33170d65c8061517b56bedefbc4218(@fibber/eslint-config-taut@https://codeload.github.com/caaat1/eslint--config--taut/tar.gz/cfd2e436ccad77ddf4994177e40ea275158fc442(eslint@10.15.0)(typescript@6.0.3))
       '@types/jsdom':
         specifier: ^30.0.0
         version: 30.0.0
@@ -525,9 +525,9 @@ packages:
       '@noble/hashes':
         optional: true
 
-  '@fibber/eslint-config-taut@https://codeload.github.com/caaat1/eslint--config--taut/tar.gz/5b861e1ca4b13632f76ff4da366917088e7c181a':
-    resolution: {gitHosted: true, integrity: sha512-/m60eTcLCGRatnYfERKJ07bTmAFV1qwPl9EXNN7VRDsymMjcyeuqUZKDs5ZRXqcqpUDxShJP4Z1FY+fANfdEbw==, tarball: https://codeload.github.com/caaat1/eslint--config--taut/tar.gz/5b861e1ca4b13632f76ff4da366917088e7c181a}
-    version: 0.1.16
+  '@fibber/eslint-config-taut@https://codeload.github.com/caaat1/eslint--config--taut/tar.gz/cfd2e436ccad77ddf4994177e40ea275158fc442':
+    resolution: {gitHosted: true, integrity: sha512-WfoJJIkEgEG/yAOi+2rZgqYRp2hv8pAkRVkLbWW51MZqbfuUgUj1Vy6FZDvZHW6pXwPg1J814A2os8bydiZAmw==, tarball: https://codeload.github.com/caaat1/eslint--config--taut/tar.gz/cfd2e436ccad77ddf4994177e40ea275158fc442}
+    version: 0.1.18
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
     hasBin: true
     peerDependencies:
@@ -983,6 +983,13 @@ packages:
     engines: {node: '>=12'}
     peerDependencies:
       eslint: '>=6.0.0'
+
+  eslint-decision@0.2.0:
+    resolution: {integrity: sha512-e3DhtPeYpTPReqYDgClfQg+n8x6MsVsCm71Ksrki/0NbwyJJ4FH+WLITaIeYShxbyxNuemdonsaZA+j+suKO3Q==}
+    engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
+    hasBin: true
+    peerDependencies:
+      eslint: ^10.15.0
 
   eslint-import-context@0.1.9:
     resolution: {integrity: sha512-K9Hb+yRaGAGUbwjhFNHvSmmkZs9+zbuoe3kFQ4V1wYjrepUFYM2dZAfNtjbbj3qsPfUfsA68Bx/ICWQMi+C8Eg==}
@@ -2049,17 +2056,17 @@ snapshots:
 
   '@exodus/bytes@1.16.0': {}
 
-  '@fibber/eslint-config-taut@https://codeload.github.com/caaat1/eslint--config--taut/tar.gz/5b861e1ca4b13632f76ff4da366917088e7c181a(eslint@10.15.0)(typescript@6.0.3)':
+  '@fibber/eslint-config-taut@https://codeload.github.com/caaat1/eslint--config--taut/tar.gz/cfd2e436ccad77ddf4994177e40ea275158fc442(eslint@10.15.0)(typescript@6.0.3)':
     dependencies:
       '@eslint-community/eslint-plugin-eslint-comments': 4.8.1(eslint@10.15.0)
       '@eslint/json': 2.1.1
       '@eslint/markdown': 9.0.0
-      '@eslint/plugin-kit': 0.7.3
       '@stylistic/eslint-plugin': 6.0.1(eslint@10.15.0)
       '@typescript-eslint/eslint-plugin': 8.72.2(@typescript-eslint/parser@8.72.2(eslint@10.15.0)(typescript@6.0.3))(eslint@10.15.0)(typescript@6.0.3)
       '@typescript-eslint/parser': 8.72.2(eslint@10.15.0)(typescript@6.0.3)
       '@typescript-eslint/utils': 8.72.2(eslint@10.15.0)(typescript@6.0.3)
       eslint: 10.15.0
+      eslint-decision: 0.2.0(eslint@10.15.0)
       eslint-import-resolver-typescript: 4.4.5(eslint-plugin-import-x@4.18.1(@typescript-eslint/utils@8.72.2(eslint@10.15.0)(typescript@6.0.3))(eslint@10.15.0))(eslint@10.15.0)
       eslint-plugin-de-morgan: 2.3.0(eslint@10.15.0)
       eslint-plugin-import-x: 4.18.1(@typescript-eslint/utils@8.72.2(eslint@10.15.0)(typescript@6.0.3))(eslint@10.15.0)
@@ -2084,11 +2091,11 @@ snapshots:
       - supports-color
       - ts-declaration-location
 
-  '@fibber/workbench-color-customizations-hwb@https://codeload.github.com/caaat1/npm--workbench-color-customizations--hwb/tar.gz/5506e5ee2b33170d65c8061517b56bedefbc4218(@fibber/eslint-config-taut@https://codeload.github.com/caaat1/eslint--config--taut/tar.gz/5b861e1ca4b13632f76ff4da366917088e7c181a(eslint@10.15.0)(typescript@6.0.3))':
+  '@fibber/workbench-color-customizations-hwb@https://codeload.github.com/caaat1/npm--workbench-color-customizations--hwb/tar.gz/5506e5ee2b33170d65c8061517b56bedefbc4218(@fibber/eslint-config-taut@https://codeload.github.com/caaat1/eslint--config--taut/tar.gz/cfd2e436ccad77ddf4994177e40ea275158fc442(eslint@10.15.0)(typescript@6.0.3))':
     dependencies:
       jsonc-parser: 3.3.1
     optionalDependencies:
-      '@fibber/eslint-config-taut': https://codeload.github.com/caaat1/eslint--config--taut/tar.gz/5b861e1ca4b13632f76ff4da366917088e7c181a(eslint@10.15.0)(typescript@6.0.3)
+      '@fibber/eslint-config-taut': https://codeload.github.com/caaat1/eslint--config--taut/tar.gz/cfd2e436ccad77ddf4994177e40ea275158fc442(eslint@10.15.0)(typescript@6.0.3)
 
   '@humanfs/core@0.19.2':
     dependencies:
@@ -2491,6 +2498,11 @@ snapshots:
     dependencies:
       eslint: 10.15.0
       semver: 7.8.6
+
+  eslint-decision@0.2.0(eslint@10.15.0):
+    dependencies:
+      '@eslint/plugin-kit': 0.7.3
+      eslint: 10.15.0
 
   eslint-import-context@0.1.9(unrs-resolver@1.13.0):
     dependencies:
